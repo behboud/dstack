@@ -10,4 +10,4 @@
 
 <When a workflow document was updated: Offer to open it in VS Code, Cursor, or the user's preferred editor or browser.>
 
-When ready for a pull request, use the separate `/visual-pr` skill.
+When ready for a pull request, use the separate `visual-pr` skill.

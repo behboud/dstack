@@ -14,7 +14,7 @@ For UI work, use the research's design-system findings. Investigate components, 
 
 ## 2. Read the Templates
 
-Read `$SKILLBASE/references/create-prd/references/prd_template.md`, `$SKILLBASE/references/decisions.md`, and `$SKILLBASE/references/show-me.md`.
+Read `references/create-prd/references/prd_template.md`, `references/decisions.md`, and `references/show-me.md`.
 
 ## 3. Draft the Whole PRD
 
@@ -25,7 +25,7 @@ Write `NN-prd-<description>.md` using the next available number, with every sect
 - **Solution Details:** every product decision, following `decisions.md`, with headers that state the result, such as "D1. Reviewers comment without signing in."
 - **Solution** and **Scope:** a short summary of the decisions and their boundaries.
 
-For UI choices, save focused `mockup-<description>.html` files in the task directory. Match the user's product, use realistic labels, and link each mockup beside its explanation in the document and conversation. In a shared doc, put each mockup inline as a `<droid-visualization>` block instead, as in Share the Documents in `planning-infra.md`.
+For UI choices, use focused mockups in the clearest available format. Match the user's product, use realistic labels, and place or link each mockup beside its explanation in the document and conversation. For shared documents, follow `planning-infra.md`.
 
 For technical questions about schemas, storage, or code structure, record them under **Deferred to TDD**.
 
@@ -37,4 +37,4 @@ Apply each piece of feedback as `decisions.md` describes, and rework **Solution*
 
 ## 5. Read the Final-Answer Template and Respond
 
-After approval, read `$SKILLBASE/references/create-prd/references/prd_final_answer_resolved.md` and use it for the handoff. TDD is the usual next step; the user can also choose an outline or direct implementation.
+After approval, read `references/create-prd/references/prd_final_answer_resolved.md` and use it for the handoff. TDD is the usual next step; the user can also choose an outline or direct implementation.

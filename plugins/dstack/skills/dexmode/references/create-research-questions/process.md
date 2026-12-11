@@ -8,7 +8,7 @@ Follow these steps in order.
 
 Read the files and sources the user names in full. Preserve exact paths, package names, repository names, and URLs as context pointers for the research agent.
 
-Use the task directory and chosen flow established by `/rpi`.
+Use the task directory and chosen flow established by the skill invocation.
 
 ## 2. Check Enough Context to Ask Good Questions
 
@@ -37,7 +37,7 @@ For frontend work, include the existing design system: components, colors and he
 
 ## 4. Read the Template and Save the Questions
 
-After reading the request and checking the context, read `$SKILLBASE/references/create-research-questions/references/research_questions_template.md`. When starting a change, also read `$SKILLBASE/references/create-research-questions/references/request_template.md` and save the original request in `NN-request-<description>.md` for later design and implementation sessions. Keep the user's desired result and exact source pointers there.
+After reading the request and checking the context, read `references/create-research-questions/references/research_questions_template.md`. When starting a change, also read `references/create-research-questions/references/request_template.md` and save the original request in `NN-request-<description>.md` for later design and implementation sessions. Keep the user's desired result and exact source pointers there.
 
 The session that talks to the user writes the request document. A delegated questions agent receives the questions task only, not the request.
 If the user hasn't described the change yet, skip the request document. Don't write a placeholder for it.
@@ -50,4 +50,4 @@ Include context pointers when the request supplies them. Give the research sessi
 
 Don't wait for the user to review the questions. Start research right away in a fresh agent, as in Delegate Phases in `SKILL.md`, passing only the research-questions document, the task directory, and the phase name. If you can't start a fresh agent, finish with the suggested research command for a new session.
 
-Then read `$SKILLBASE/references/create-research-questions/references/research_questions_final_answer.md` and respond using that template, filling in the saved file path, task directory, and chosen flow.
+Then read `references/create-research-questions/references/research_questions_final_answer.md` and respond using that template, filling in the saved file path, task directory, and chosen flow.

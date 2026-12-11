@@ -20,7 +20,7 @@ Read relevant code and use `codebase-locator`, `codebase-analyzer`, and `codebas
 
 ## 4. Read the Templates and Visual Guidance
 
-Read `$SKILLBASE/references/iterate-tdd/references/tdd_template.md`, `$SKILLBASE/references/decisions.md`, and `$SKILLBASE/references/show-me.md`.
+Read `references/iterate-tdd/references/tdd_template.md`, `references/decisions.md`, and `references/show-me.md`.
 
 ## 5. Apply the Feedback and Update the TDD
 
@@ -28,7 +28,7 @@ Apply the feedback as `decisions.md` describes: change the decision it targets a
 
 Rework the affected sections in place, expressing current behavior and the change within **System Design** and the in-code structure within **Program Design**. Preserve the path and metadata, updating `repos` as needed.
 
-Use headers that state the finding or agreed behavior, short paragraphs, and visuals beside their explanations. Keep linked HTML diagrams, inline `<droid-visualization>` diagrams, and patterns current. With the user's agreement, update the PRD and mockups when technical choices change product behavior.
+Use headers that state the finding or agreed behavior, short paragraphs, and visuals beside their explanations. Keep diagrams and patterns current. With the user's agreement, update the PRD and mockups when technical choices change product behavior.
 
 ## 6. Continue or Review the Design
 
@@ -38,4 +38,4 @@ For a continuing review, name the first decision the user hasn't reviewed. After
 
 ## 7. Read the Final-Answer Template and Respond
 
-After the design is approved, read `$SKILLBASE/references/iterate-tdd/references/tdd_final_answer_resolved.md` and offer an outline or direct implementation.
+After the design is approved, read `references/iterate-tdd/references/tdd_final_answer_resolved.md` and offer an outline or direct implementation.

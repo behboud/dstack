@@ -25,7 +25,7 @@ repos:
 
 ## Design
 
-<Decisions from the most fundamental to the least, written as described in `$SKILLBASE/references/decisions.md`. Product decisions come first: what users see and do. Technical decisions follow and build on them. Number both in one sequence.>
+<Decisions from the most fundamental to the least, written as described in `references/decisions.md`. Product decisions come first: what users see and do. Technical decisions follow and build on them. Number both in one sequence.>
 
 ### D1. <What users will see or be able to do>
 

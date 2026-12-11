@@ -14,11 +14,11 @@ Read the source files cited by the documents and check the project's test and ve
 
 ## 3. Read the Visual Guidance and Document Template
 
-Read `$SKILLBASE/references/show-me.md` and `$SKILLBASE/references/create-structure-outline/references/structure_outline_template.md`.
+Read `references/show-me.md` and `references/create-structure-outline/references/structure_outline_template.md`.
 
 ## 4. Divide the Work into Slices
 
-Read `$SKILLBASE/references/slicing.md` and divide the work into slices that each make tangible progress. Each phase of the outline is one slice: it should work and be verifiable when it ends. For example, first serve a simple result end to end, then add editing, then an error path, each with its tests.
+Read `references/slicing.md` and divide the work into slices that each make tangible progress. Each phase of the outline is one slice: it should work and be verifiable when it ends. For example, first serve a simple result end to end, then add editing, then an error path, each with its tests.
 
 Adapt this approach to the actual work. Some changes are best as one phase; others need a safe preparatory step. Order phases so their checks can run with the work completed so far.
 
@@ -29,7 +29,7 @@ For each phase, describe:
 - Tests following the project's existing patterns.
 - Runnable automated checks and any checks that need human judgment.
 
-Choose and order the visual views for the phase. A contract or data shape may explain the work better than starting with a file tree. Put short explanations between views. Use focused diffs for existing shapes and full target shapes for new code. Use the tree format from `/show-me` when file ownership matters.
+Choose and order the visual views for the phase. A contract or data shape may explain the work better than starting with a file tree. Put short explanations between views. Use focused diffs for existing shapes and full target shapes for new code. Use the tree format from `references/show-me.md` when file ownership matters.
 
 ## 5. Write the Outline
 
@@ -45,6 +45,6 @@ Verify any factual corrections, then revise the outline in place. Treat scope, o
 
 ## 7. Read the Final-Answer Template and Respond
 
-Read `$SKILLBASE/references/create-structure-outline/references/structure_outline_final_answer.md` and provide the document path and suggested implementation command for the user's next session.
+Read `references/create-structure-outline/references/structure_outline_final_answer.md` and provide the document path and suggested implementation command for the user's next session.
 
 Offer to open the document for review in VS Code, Cursor, or the user's preferred editor or browser.

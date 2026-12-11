@@ -18,7 +18,7 @@ Read the relevant source and use the research agents when useful to check curren
 
 ## 4. Read the Document Template and Visual Guidance
 
-Read `$SKILLBASE/references/iterate-design-discussion/references/design_discussion_template.md`, `$SKILLBASE/references/decisions.md`, and `$SKILLBASE/references/show-me.md` before revising the discussion.
+Read `references/iterate-design-discussion/references/design_discussion_template.md`, `references/decisions.md`, and `references/show-me.md` before revising the discussion.
 
 ## 5. Apply the Feedback and Update the Document
 
@@ -28,14 +28,14 @@ Update the existing file in place. Rework the current state, desired state, patt
 
 Keep decisions top down: product decisions and mockups, then system architecture, then program design. When a product decision changes, update its mockup or workflow and check the technical decisions after it.
 
-Use headers that state the section's main point. Update diagrams, linked HTML mockups, and inline `<droid-visualization>` blocks beside the prose they support. Preserve document metadata and update the `repos` list when the researched repositories change.
+Use headers that state the section's main point. Update diagrams, linked HTML mockups, and host-supported visuals beside the prose they support. Preserve document metadata and update the `repos` list when the researched repositories change.
 
 ## 6. Continue the Review or Hand Off
 
 Offer to open the document for review in VS Code, Cursor, or the user's preferred editor or browser.
 
-While the user is still reviewing, read `$SKILLBASE/references/iterate-design-discussion/references/design_discussion_final_answer.md` and name the first decision the user hasn't reviewed.
+While the user is still reviewing, read `references/iterate-design-discussion/references/design_discussion_final_answer.md` and name the first decision the user hasn't reviewed.
 
-When the user approves the whole design, read `$SKILLBASE/references/iterate-design-discussion/references/design_discussion_final_answer_resolved.md` and suggest an outline or direct implementation.
+When the user approves the whole design, read `references/iterate-design-discussion/references/design_discussion_final_answer_resolved.md` and suggest an outline or direct implementation.
 
 For a requested early handoff, save the document, name the decisions the user hasn't reviewed, then follow the requested step.

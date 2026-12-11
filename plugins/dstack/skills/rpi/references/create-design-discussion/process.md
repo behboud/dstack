@@ -16,9 +16,9 @@ When a choice depends on facts that the research has not established, use `codeb
 
 ## 3. Read the Templates and Visual Guidance
 
-Read `$SKILLBASE/references/create-design-discussion/references/design_discussion_template.md`, `$SKILLBASE/references/decisions.md`, and `$SKILLBASE/references/show-me.md`.
+Read `references/create-design-discussion/references/design_discussion_template.md`, `references/decisions.md`, and `references/show-me.md`.
 
-For product decisions, show what users see and do: a linked HTML mockup for a screen, or a workflow for a sequence of steps, as numbered steps or a Mermaid flowchart. Skip the view when a sentence makes the point.
+For product decisions, show what users see and do: a mockup for a screen, or a workflow for a sequence of steps, as numbered steps or a diagram. Skip the view when a sentence makes the point.
 
 For technical decisions, use focused before-and-after diagrams, trees, contracts, or pseudocode. Place each view beside the short explanation it supports.
 
@@ -42,14 +42,14 @@ In the main conversation, ask the user to read **Design** from the top and give 
 
 Apply each piece of feedback as `decisions.md` describes: change the decision it targets and any later ones that depend on it, and treat earlier ones as approved. Rework the other sections in place to match. Then name the first decision the user hasn't reviewed.
 
-For visual choices, save a focused HTML mockup or diagram beside the document and provide an ordinary local link. Match the project's visual conventions and use real labels. In a shared doc, put mockups and complex diagrams inline as `<droid-visualization>` blocks instead, as in Share the Documents in `planning-infra.md`.
+For visual choices, use a focused mockup or diagram in the clearest available format. Place it beside its explanation, or link a saved artifact from there. Match the project's visual conventions and use real labels. For shared documents, follow `planning-infra.md`.
 
 ## 6. Read the Appropriate Final-Answer Template
 
 Offer to open the document for review in VS Code, Cursor, or the user's preferred editor or browser.
 
-While the user is still reviewing, read `$SKILLBASE/references/create-design-discussion/references/design_discussion_final_answer.md` and fill it with the document path and the first decision the user hasn't reviewed.
+While the user is still reviewing, read `references/create-design-discussion/references/design_discussion_final_answer.md` and fill it with the document path and the first decision the user hasn't reviewed.
 
-When the user approves the whole design, read `$SKILLBASE/references/create-design-discussion/references/design_discussion_final_answer_resolved.md`. Use `$SKILLBASE/references/workflow.md` for the next command. Offer an outline or direct implementation.
+When the user approves the whole design, read `references/create-design-discussion/references/design_discussion_final_answer_resolved.md`. Use `references/workflow.md` for the next command. Offer an outline or direct implementation.
 
 For a requested early handoff, save the document, name the decisions the user hasn't reviewed, then follow the requested step.

@@ -6,7 +6,7 @@ Follow these steps in order.
 
 ## 1. Read the Research Scope
 
-Use either a research-questions document or a direct question, such as `/rpi create research for how the electric collections connect to tanstack`. A direct question starts research immediately and produces one document answering that question. Match the depth to the question.
+Use either a research-questions document or a direct question, such as “Research how the electric collections connect to TanStack.” A direct question starts research immediately and produces one document answering that question. Match the depth to the question.
 
 When using a research-questions document, read it in full in the main context before delegating and use it as the whole task context.
 Do not open the request document or any design document in this phase.
@@ -42,9 +42,9 @@ Wait for all investigations to finish before synthesizing. Check the evidence, r
 
 Gather the current date and an identifier and commit SHA for each repository researched. Use `repos: []` when none apply. Select the next available `NN-` number in the task directory and a short description for `NN-research-<description>.md`.
 
-Now that the research is complete, read `$SKILLBASE/references/create-research/references/research_template.md`.
+Now that the research is complete, read `references/create-research/references/research_template.md`.
 
-Read the vendored `/show-me` instructions at `$SKILLBASE/references/show-me.md` for the visual explanations in the document. Use its current-state views to show the system as it exists today.
+Read the visual guidance at `references/show-me.md` for the visual explanations in the document. Use its current-state views to show the system as it exists today.
 
 ## 6. Write the Research Document
 
@@ -66,7 +66,7 @@ If questions remain, do one targeted follow-up investigation and weave its findi
 
 ## 8. Read the Final-Answer Template and Respond
 
-Read `$SKILLBASE/references/workflow.md` to select the next step, then read `$SKILLBASE/references/create-research/references/research_final_answer.md` and respond using that template. Fill in the research path, next step, task directory, and chosen flow. Mention remaining open questions when present.
+Read `references/workflow.md` to select the next step, then read `references/create-research/references/research_final_answer.md` and respond using that template. Fill in the research path, next step, task directory, and chosen flow. Mention remaining open questions when present.
 
 Offer to open the document for review in VS Code, Cursor, or the user's preferred editor or browser.
 

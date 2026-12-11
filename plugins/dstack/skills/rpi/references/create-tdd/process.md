@@ -12,7 +12,7 @@ Use the research agents to establish facts or find code patterns that affect a d
 
 ## 2. Read the Templates
 
-Read `$SKILLBASE/references/create-tdd/references/tdd_template.md`, `$SKILLBASE/references/decisions.md`, and `$SKILLBASE/references/show-me.md`.
+Read `references/create-tdd/references/tdd_template.md`, `references/decisions.md`, and `references/show-me.md`.
 
 Write `NN-tdd-<description>.md` using the next available number, drafting every section in the steps below. Fill `repos` with relevant identifiers and SHAs, or use `repos: []`.
 
@@ -24,7 +24,7 @@ Use Mermaid for data flow, control flow, and sequences. Show the contracts that 
 
 Write every system-design decision following `decisions.md`, starting at D1.
 
-When a diagram needs more room, save a focused `diagram-<description>.html` file in the task directory and link it beside its explanation. Use the project's visual conventions and real labels. In a shared doc, draw a complex diagram inline as a `<droid-visualization>` block instead, as in Share the Documents in `planning-infra.md`.
+When a diagram needs more room, use the clearest available format and place it beside its explanation, or link a saved artifact from there. Use the project's visual conventions and real labels. For shared documents, follow `planning-infra.md`.
 
 ## 4. Draft Program Design
 
@@ -44,4 +44,4 @@ Offer to open the document in VS Code, Cursor, or the user's preferred editor or
 
 ## 6. Read the Final-Answer Template and Respond
 
-After the TDD is approved, read `$SKILLBASE/references/create-tdd/references/tdd_final_answer_resolved.md`. Offer an outline or direct implementation.
+After the TDD is approved, read `references/create-tdd/references/tdd_final_answer_resolved.md`. Offer an outline or direct implementation.

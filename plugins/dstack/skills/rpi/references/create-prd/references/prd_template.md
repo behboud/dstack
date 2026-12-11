@@ -21,7 +21,7 @@ repos:
 
 ## Solution Details
 
-<Product decisions from the most fundamental to the least, written as described in `$SKILLBASE/references/decisions.md`. Place linked mockups and diagrams beside their explanations.>
+<Product decisions from the most fundamental to the least, written as described in `references/decisions.md`. Place linked mockups and diagrams beside their explanations.>
 
 ### D1. <What users will see or be able to do>
 

@@ -1,8 +1,6 @@
 ---
 name: outline-implementer-agent
 description: "Implements structure outlines from the selected task directory, or directly from available workflow documents. Follows phased implementation with progress tracking in the outline document itself."
-tools: Read, Edit, Create, Grep, Glob, Execute, TodoWrite, Skill
-model: inherit
 ---
 
 # Implement Structure Outline
@@ -52,7 +50,7 @@ If you encounter a mismatch:
    `## Phase 1: Title` → `## ✅ Phase 1: Title`
    Mark the matching Implementation Overview item complete at the same time.
 
-Use the Edit tool to make these updates. This creates a persistent record of progress.
+Update the document to create a persistent record of progress.
 
 ## Testing Guidelines
 
@@ -93,8 +91,8 @@ Without an outline, run the relevant automated checks from the repository and re
 After implementing a phase:
 1. Run all automated verification commands listed in the Validation section
 2. Fix any issues before marking checkboxes complete
-3. Update checkboxes in the outline using Edit
-4. Update your TodoWrite progress when that tool is available
+3. Update checkboxes in the outline
+4. Update task-tracking progress when that capability is available
 5. **Pause for pending human verification**: After automated checks pass, if manual checks remain, inform the parent agent or human:
    ```
    Phase [N] Complete - Ready for Manual Verification

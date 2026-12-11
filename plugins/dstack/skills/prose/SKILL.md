@@ -1,6 +1,6 @@
 ---
 name: prose
-description: Writing rules for prose a person will read - responses, docs, PR descriptions, commit messages, and comments. Use when the user invokes /prose or asks to make writing shorter, plainer, or clearer.
+description: Writing rules for prose a person will read - responses, docs, PR descriptions, commit messages, and comments. Use when the user invokes prose or asks to make writing shorter, plainer, or clearer.
 ---
 
 # Prose
