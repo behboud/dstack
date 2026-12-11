@@ -6,7 +6,7 @@ Milestones in a task that start an automation, and the automation each one start
 
 Keep at most one set of PR automations at once. If they already exist, keep them instead of creating more.
 
-When the task's first PR opens, create three automations that ping the orchestrator's session, all with the prompt below. Automations only take UTC, and Pacific evenings fall on the next day in UTC:
+When the task's first PR opens, create three automations that ping the orchestrator's session, all with the prompt below. Express the Pacific schedule in the scheduler's timezone, accounting for daylight saving time. The UTC examples below use Pacific daylight time; Pacific evenings fall on the next UTC day:
 
 - **Work hours, 9:00 to 18:00 Pacific, Monday to Friday, every 30 minutes:**
   - `*/30 16-23 * * 1-5` for mornings and afternoons.
@@ -15,7 +15,7 @@ When the task's first PR opens, create three automations that ping the orchestra
 - **Prompt:**
 
 ```text
-Check the open PRs following <rpi-invocation> shipping.md, shepherding-prs.md, and review-comments.md.
+Check the open PRs following <skill-invocation> shipping.md, shepherding-prs.md, and review-comments.md.
 If nothing changed since the last check, end your turn without saying anything.
 If any PRs are green, resolved, and ready for review, output the Slack block for all of them, as in Ready for Review in shepherding-prs.md.
 ```

@@ -16,11 +16,11 @@ Check the feedback against source files and existing tests. Use the research age
 
 ## 3. Read the Templates and Visual Guidance
 
-Read `$SKILLBASE/references/iterate-structure-outline/references/structure_outline_template.md` and `$SKILLBASE/references/show-me.md`.
+Read `references/iterate-structure-outline/references/structure_outline_template.md` and `references/show-me.md`.
 
 ## 4. Rework the Phases
 
-Read `$SKILLBASE/references/slicing.md`. Reorganize the work into slices that each make tangible progress, crossing relevant module boundaries where useful. Each phase's checks should work with the code completed by that point. Include code shapes, ownership, test changes, and enough explanation to review each result.
+Read `references/slicing.md`. Reorganize the work into slices that each make tangible progress, crossing relevant module boundaries where useful. Each phase's checks should work with the code completed by that point. Include code shapes, ownership, test changes, and enough explanation to review each result.
 
 Apply scope and ordering feedback to the phases and overview together. Incorporate answered questions into the relevant sections. Preserve valid completion markers for work already verified, and identify checks that need another run when scope changes.
 
@@ -32,6 +32,6 @@ Treat outline feedback as a request to update the outline. A request to implemen
 
 ## 6. Read the Final-Answer Template and Respond
 
-Read `$SKILLBASE/references/iterate-structure-outline/references/structure_outline_final_answer.md` and provide the updated file path and next command.
+Read `references/iterate-structure-outline/references/structure_outline_final_answer.md` and provide the updated file path and next command.
 
 Offer to open the document for review in VS Code, Cursor, or the user's preferred editor or browser.

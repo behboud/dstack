@@ -21,7 +21,7 @@ flowchart TD
     TDD --> Outline
     TDD --> Implementation
     Outline --> Implementation
-    Implementation --> VisualPR[Separate /visual-pr skill]
+    Implementation --> VisualPR[Separate visual-pr skill]
 ```
 
 | Flow | After research | Typical next step | Other choices |
@@ -55,17 +55,13 @@ The user can start at any step. After research or any design step, they can choo
 Use a separate context window for each phase by default.
 This holds even when one instruction covers several phases ("do questions and research"): run them in sequence with a fresh agent or session per phase, and hand off through the saved documents only. For small work, the agent that did the planning can also handle the implementation.
 
-Save current decisions, user approvals, and unfinished questions in the document before handing off. Each next command includes the task directory and chosen flow, for example:
+Save current decisions, user approvals, and unfinished questions in the document before handing off. Each next handoff includes the task directory and chosen flow, for example:
 
 ```text
-/rpi research .agents/artifacts/task-retries; next: PRD then TDD
-/rpi make a PRD .agents/artifacts/task-retries; flow: PRD then TDD
-/rpi make an outline .agents/artifacts/task-retries
-/rpi implement .agents/artifacts/task-retries
+Research .agents/artifacts/task-retries; next: PRD then TDD
+Make a PRD in .agents/artifacts/task-retries; flow: PRD then TDD
+Make an outline in .agents/artifacts/task-retries
+Implement .agents/artifacts/task-retries
 ```
 
-The user can also continue here or compact before running the next command. Feedback updates the document that owns the choice, either in the current session or through a new `/rpi` invocation:
-
-```text
-/rpi update the TDD .agents/artifacts/task-retries to use the existing worker queue
-```
+Phrase the invocation using whatever skill command or session handoff mechanism the current host provides. The user can continue here, compact, or open a fresh session. Feedback updates the document that owns the choice in the current session or a new delegated session.

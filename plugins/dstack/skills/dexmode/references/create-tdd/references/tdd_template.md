@@ -7,7 +7,7 @@ repos:
 
 # <Technical Design Title>
 
-<Write each choice in both sections as described in `$SKILLBASE/references/decisions.md`. Number them in one sequence: system design first, then program design.>
+<Write each choice in both sections as described in `references/decisions.md`. Number them in one sequence: system design first, then program design.>
 
 ## System Design
 

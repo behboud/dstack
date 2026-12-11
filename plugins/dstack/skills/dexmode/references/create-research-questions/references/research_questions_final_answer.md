@@ -5,5 +5,5 @@ Saved the research questions in `<saved-file-path>`, and research has started fr
 If research didn't start, run this command after compaction or in a new session:
 
 ```text
-<rpi-invocation> research <task-directory>; flow: <chosen-flow>
+<skill-invocation> research <task-directory>; flow: <chosen-flow>
 ```

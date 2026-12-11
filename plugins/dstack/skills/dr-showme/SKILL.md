@@ -1,6 +1,6 @@
 ---
 name: dr-showme
-description: Help the user understand the current topic visually in Droid's desktop or web chat, with concise diagrams, code-shape sketches, json-render charts, Mermaid, and droid-visualization mockups. Use when the user invokes /dr-showme.
+description: Help the user understand the current topic visually with concise diagrams, code-shape sketches, charts, Mermaid, and mockups. Use when the user invokes dr-showme.
 ---
 
 Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key point clear, and scale the views to the change. A small change needs one view. A large one, such as a PR with many files or 1,000+ lines, starts with its code shape (a file-layout diff tree of every changed area), then shows each major part in depth: a component tree for UI, a call tree for runtime flow, a pseudocode diff for logic. A single algorithm diff isn't enough for a large change.
@@ -123,62 +123,25 @@ function expandSkill(command: string): string {
 }
 ```
 
-- For a visual UI, layout, state comparison, or concept too dense for Mermaid, write one focused HTML file — a diagram, an infographic, or a short slide deck, whichever fits the point. Match the product's colors, type, spacing, and components; use real labels and data; support desktop and mobile. Then open it for the user:
+- For a visual UI, layout, state comparison, or concept too dense for Mermaid or the host text formats, use a focused HTML file, image, or another visualization format the host can render well. Match the product's colors, type, spacing, and components; use real labels and data; support desktop and mobile. Then open it for the user:
 
 ```
-Bash(open path/to/show-me-{description}.html)
+Open the artifact with the available local preview or browser mechanism.
 ```
 
 ### Render Visuals in the Chat Stream
 
-Use `<json-render>` blocks in assistant messages when a visual materially helps understanding. In static sites, PR descriptions, shared documents, and other files, show the same content as a Markdown table, a Mermaid diagram, raw HTML, or an image.
+Use the strongest representation supported by the current host when a visual materially helps understanding. In static sites, PR descriptions, shared documents, and other files, show the same content as a Markdown table, a Mermaid diagram, raw HTML, or an image.
 
-### Render Visuals in Droid Chat
+### Render Visuals in Chat or Files
 
-In the desktop and web chat, choose by what the visual is:
+Choose the representation supported by the current host:
 
-- Charts and dashboards: a `<json-render>` block, written raw in the reply as single-line JSON, not in a code fence. Use `Card`, `Box`, `Metric`, `BarChart`, `Sparkline`, `Table`, `ProgressBar`, `StatusLine`, `Badge`, and `Timeline`. Every element has `type`, `props`, and `children`:
+- Use Mermaid or call/data-flow diagrams for systems and interactions.
+- Use Markdown tables or focused chart components for values and comparisons.
+- Use HTML, an image, or another host-supported visual format for a mockup or diagram too dense for Mermaid.
+- Keep the visual beside the short text it supports, and avoid placeholders or invented data.
 
-```text
-<json-render>{"root":"ci","elements":{"ci":{"type":"Card","props":{"title":"CI this week"},"children":["kpis","runs"]},"kpis":{"type":"Box","props":{"flexDirection":"row","gap":2},"children":["pass","p95"]},"pass":{"type":"Metric","props":{"label":"Pass rate","value":"96%","trend":"up"},"children":[]},"p95":{"type":"Metric","props":{"label":"p95 duration","value":"14 min","trend":"down"},"children":[]},"runs":{"type":"BarChart","props":{"data":[{"label":"Mon","value":12},{"label":"Tue","value":9},{"label":"Wed","value":15}]},"children":[]}}}</json-render>
-```
-
-- Systems, flows, and swimlanes: Mermaid. Use a `sequenceDiagram` (above) for who calls whom, and a flowchart with one `subgraph` per lane for who does what:
-
-```mermaid
-flowchart LR
-    subgraph Author
-        open[Open PR]
-    end
-    subgraph CI
-        checks[Run checks]
-    end
-    subgraph Reviewer
-        approve[Approve]
-    end
-    open --> checks --> approve
-```
-
-- Mockups, and diagrams Mermaid can't draw, or a Mermaid diagram the user can't follow: a `<droid-visualization>` block, in place of the HTML file. Activate the `visualize` skill first and follow its rules: raw in the reply, not in a code fence, one root element with an `id`, theme variables for every color, and no network. Keep charts and dashboards in `<json-render>`, even though `visualize` prefers `<droid-visualization>` for them.
-
-```html
-<droid-visualization>
-<div id="send-button" class="vis-row">
-  <div class="vis-card vis-stack">
-    <p class="vis-subtitle">Current · 4px radius</p>
-    <button class="btn">Send</button>
-  </div>
-  <div class="vis-card vis-stack">
-    <p class="vis-subtitle">Proposed · accent pill</p>
-    <button class="btn pill">Send</button>
-  </div>
-</div>
-<style>
-  #send-button .btn { padding: 4px 10px; font: inherit; font-size: 12px; color: var(--vis-text); background: var(--vis-surface-raised); border: 1px solid var(--vis-border-strong); border-radius: 4px; }
-  #send-button .pill { color: var(--vis-accent-ink); background: var(--vis-accent); border: 0; border-radius: 999px; }
-</style>
-</droid-visualization>
-```
 ### guidance
 
 Place each visual next to the short text it supports. Keep only the calls, files, props, states, and boundaries needed to answer the user's current question or the options to resolve the current discussion point.

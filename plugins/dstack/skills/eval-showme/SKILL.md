@@ -1,6 +1,6 @@
 ---
 name: eval-showme
-description: Explain an eval to the user in short text blocks - either what one eval case tests, turn by turn, or the story of how a prompt was arrived at line by line against its evals, with results per model at each step. Use when the user invokes /eval-showme, asks to see or explain an eval case, behavioral scenario, or eval task, or asks how a prompt or reminder got its current wording.
+description: Explain an eval to the user in short text blocks - either what one eval case tests, turn by turn, or the story of how a prompt was arrived at line by line against its evals, with results per model at each step. Use when the user invokes eval-showme, asks to see or explain an eval case, behavioral scenario, or eval task, or asks how a prompt or reminder got its current wording.
 ---
 
 Pick the view that matches what the user asked for, read its reference, and follow it.
