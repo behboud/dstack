@@ -1,6 +1,18 @@
 # Review Comments
 
-How to handle review comments on a PR. The agent that owns the PR fixes P0 and P1 findings and replies on each P2 thread. You send it that work, then point the user at the replies. Write every reply and message following `prose.md` and `show-me.md`. Start every reply the agent posts on a PR, including fix, defer, and drop replies, with the small-text line `<sub>Written by $MODEL</sub>`, where `$MODEL` is the name of the model writing the reply (for example, `Claude Opus 4.5`), on its own line above the reply, so readers can tell it apart from a human's. For how to talk with the user, follow the Work With the User section in `SKILL.md`.
+How to handle review comments on a PR.
+
+The agent that owns the PR fixes P0 and P1 findings and replies on each P2 thread.
+
+You send it that work, then point the user at the replies.
+
+Write every reply and message following `prose.md` and `show-me.md`.
+
+Start every reply the agent posts on a PR, including fix, defer, and drop replies, with the small-text line `<sub>Written by $MODEL</sub>`, where `$MODEL` is the name of the model writing the reply (for example, `Claude Opus 4.5`), on its own line above the reply, so readers can tell it apart from a human's.
+
+When a `<factory-pr-autofix>` or other message brings a comment or review, add an `eyes` reaction to it on GitHub before you start on it.
+
+For how to talk with the user, follow the Work With the User section in `SKILL.md`.
 
 ## Send the Owning Agent
 
@@ -62,7 +74,7 @@ Tell the owning agent to:
 - Run lint, typecheck, unit tests, and the e2e spec locally, then push in one batch.
 - Reply on each fixed thread with the commit that fixes it, and resolve it.
 - Update the PR description and screenshots if anything visible changed.
-- Leave auto-merge off and report back with the new head SHA and the check results. Run a risk check on just the new changes before auto-merge goes back on.
+- Leave auto-merge off and report back with the new head SHA and the check results. Turn auto-merge back on once checks pass on the new head.
 
 ## Post Replies
 
