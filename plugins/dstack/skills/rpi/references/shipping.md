@@ -4,17 +4,17 @@ How to get each slice merged and reviewed. Plan the slices with `slicing.md` fir
 
 ## Keep Changes Small
 
-- Within a slice, design each PR so an automated risk reviewer can approve it alone: small, well tested, and away from startup and hot paths.
-- When a phase comes out too big, split it into numbered sub-PRs: 4.2.1, 4.2.2.
-- CI blocks code without a production caller. Make each sub-PR as small as possible. When its caller lands in a later sub-PR, mark the export with a `/** @public */` comment, which knip skips, as in `packages/common/src/api/organization/routing/index.ts`. Remove the tag in the PR that adds the caller.
-- aim for <300 lines of production code changed per PR, but this is a loose ceiling. some may be much smaller, and splitting may be so inconvenient as to justify going over.
+- Ship a slice as one PR by default. Split it only when it passes ~600 production lines.
+- Every PR is testable on its own: once it merges, someone can run it, or a test drives it through its real caller.
+- When you split, split by behavior, not by layer, so each sub-PR still runs (4.2.1, 4.2.2).
+- CI may block code without a production caller. When its caller lands in a later sub-PR, mark the export with a `/** @public */` comment, which knip skips, as in `packages/common/src/api/organization/routing/index.ts`. Remove the tag in the PR that adds the caller.
+- Aim for 200–600 production lines per PR.
 - Each PR carries its own tests for what it adds, so tests land with their code.
 - PR titles should include the slice number, if applicable, e.g. feat(cli): 4.2.1: ...
 
 ## Navigate Code Owners
 
-- Before opening each PR, check its files against `CODEOWNERS` on the base branch.
-- Put any code-owned change in its own smallest PR, before or after the main change, so the owner reviews only that piece.
+- Before opening each PR, check its files against `CODEOWNERS` on the base branch, so you know who will review it.
 
 ## Keep N Live PRs
 
@@ -72,6 +72,7 @@ The user will tell you how many ready slots to keep. Default to 2.
 
 - Don't add explicit blocking dependencies between steps; just file the issues.
 - Each PR names the issue it closes (for example "Closes ABC-123"), so merging closes it.
+- When you call `CreateTask` for a Linear issue, title the task `TICKETID: two-words: task title`, as in `AC-3211: request-review: ask for a review from the doc toolbar`.
 - Keep each issue's state in step with its PR: no PR, draft, in review, merged.
 - Update the tree when a slice is split, merged, or dropped.
 - For a flagged ship, file a last issue to remove the flag once it's on for everyone, as in `feature-flags.md`.
@@ -98,23 +99,7 @@ Push once, then report back with the new head SHA.
 
 Send the simplify step again after each round of review fixes.
 
-After the polish pass, mark the PR ready if a slot is open. Otherwise it waits as a draft, and the risk check below applies.
-
-## Risk check
-
-The local risk check is optional. It only front-runs the repo's risk review for a PR that has to wait.
-
-- **A ready slot is open:** skip the local risk check. Mark the PR ready and let the repo's own risk review and review bot run on it.
-- **Every ready slot is taken and the PR waits as a draft in the queue:** run the local risk check while it waits, so it comes out of the queue with the findings already fixed. A clean risk check makes it more likely the PR merges without a human.
-- **The repo has no risk review:** skip it.
-
-To run it:
-
-1. The owning agent finishes the polish pass, with the PR still a draft.
-2. A fresh, read-only agent runs the risk assessment and code review without posting anything, then reports back.
-3. The owning agent fixes P0 and P1 findings. P2 and lower findings, and edge cases, go to the user before any fix, written as in Reply on P2 Threads in `review-comments.md`.
-
-When a slot opens, mark the PR ready whether or not the local risk check has finished.
+After the polish pass, mark the PR ready if a slot is open. Otherwise it waits as a draft.
 
 ## Propose a Preview
 
