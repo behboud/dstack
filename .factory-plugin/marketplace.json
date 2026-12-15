@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "dstack",
-      "description": "rpi and dexmode for research, design, and implementation, plus dr-showme and eval-showme for visual explanations",
+      "description": "rpi for research, design, and implementation, plus show-me for visual and eval explanations",
       "source": "./plugins/dstack",
       "category": "productivity",
       "tags": ["research", "design", "implementation", "visuals"]

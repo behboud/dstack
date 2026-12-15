@@ -6,7 +6,7 @@
 - <Checks run and their results.>
 
 **Review:**
-- <Manual checks or unresolved issues, when present.>
+- <Blocked checks, essential human actions, or unresolved issues, when present.>
 
 <With an outline: Progress is recorded in `<outline-path>`.>
 

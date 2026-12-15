@@ -30,13 +30,9 @@ repos:
 
 ### Validation
 
-#### Automated Verification
+- [ ] <Agent-executable check, expected result, and evidence. Identify any planned tool or command and its prerequisite setup.>
 
-- [ ] <Runnable command and what it verifies.>
-
-#### Manual Verification
-
-<Include checks requiring human judgment when applicable.>
+<Only if essential: human action requiring physical presence or access or permission the agent cannot obtain or request, the blocker, attempts or required attempts to enable agent verification, and evidence needed.>
 
 ## Phase 2: <Next Testable Result>
 

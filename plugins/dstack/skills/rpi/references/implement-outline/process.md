@@ -20,15 +20,17 @@ With an outline, assign the next phase by default, including its phase number an
 
 ## 3. Verify and Record Progress
 
-Review the agent's result and verification evidence. Fix failed checks before marking them passed. In an outline, check automated validation items as they pass. Check manual items when the user confirms them, then mark the overview item and phase heading complete with `✅` once all validation is confirmed.
+Review the agent's result and verification evidence. For existing outlines, convert human-assigned checks into agent-executable checks wherever possible, including browser-based inspection. Review applicable ADRs and arrange missing verification capabilities as a prerequisite or earlier phase, following authorization and security requirements. Request available permissions rather than treating them as inherently unavailable.
 
-Continue to the next phase once automated checks pass and no manual checks remain. Pause for pending manual checks by default. Follow a request to run a group or all phases continuously, verifying between phases and leaving unconfirmed manual checks pending for the final review.
+Fix failed checks before marking them passed. Check validation items only when supported by evidence, then mark the overview item and phase heading complete with `✅` once all validation is confirmed. Continue within the assigned scope after verification passes.
+
+If a check genuinely requires physical action the agent cannot perform, or access or permission it cannot obtain or request, record the blocker, attempts to enable verification, and evidence needed. Ask the user for the necessary action and leave the check and phase incomplete until evidence confirms it. Report other unavailable checks as blockers, not as human tasks or passes. When assigned multiple phases, verify between phases and do not proceed past a failed or blocked prerequisite.
 
 If code and design differ in a way that changes the agreed result, present the mismatch and ask the user to settle the approach.
 
 ## 4. Report the Current Result
 
-Summarize what changed, checks run, and any manual verification needed. For a phase pause, state the next phase and wait for the user's test results or request to continue.
+Summarize what changed, checks run and their evidence, and any blocked verification or essential human action. State the next phase when work pauses.
 
 When a workflow document was updated, offer to open it for review in VS Code, Cursor, or the user's preferred editor or browser.
 
