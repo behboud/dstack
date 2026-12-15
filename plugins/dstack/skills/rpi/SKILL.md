@@ -40,6 +40,7 @@ Update an existing document by default; create one when needed or requested. Whe
 
 - Never walk the user through design questions one at a time. Draft the whole document first, each decision written as your proposal with its alternatives, then ask the user to review it from the top. Ask in chat only when you're blocked, one question with your recommendation.
 - Ask questions using the interaction mechanism available in the current host. Prefer one plain-text question with a recommendation when no structured question capability exists.
+- Automated verification must run end to end without human interaction or approval prompts. Complete any required one-time authorization during setup.
 - Show options as pictures or as a diff of the plan.
 - Keep messages short and plain.
 - Write every PR as slice (PR), linking the slice number to its heading on the review site and the PR number to the PR: `[5.5](https://review.example.com/slices.html#slice-5-5) ([#1234](https://git.example.com/org/repo/pull/1234))`, or `[5.6](https://review.example.com/slices.html#slice-5-6) (no PR)` before it opens.
