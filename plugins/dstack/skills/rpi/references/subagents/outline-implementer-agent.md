@@ -43,10 +43,10 @@ If you encounter a mismatch:
 
 **Update the outline document**, when present, as you complete work:
 
-1. **Validation checkboxes**: When automated verification passes, update checkboxes:
+1. **Validation checkboxes**: When verification passes with evidence, update checkboxes:
    `- [ ] \`bun run typecheck\`` → `- [x] \`bun run typecheck\``
 
-2. **Phase completion**: When ALL validation for a phase passes (automated AND manual confirmed), mark the phase title:
+2. **Phase completion**: When all validation for a phase passes with evidence, mark the phase title:
    `## Phase 1: Title` → `## ✅ Phase 1: Title`
    Mark the matching Implementation Overview item complete at the same time.
 
@@ -86,29 +86,13 @@ test('given a line inserted above the quote, the thread anchor moves down one li
 ```
 ## Verification Approach
 
-Without an outline, run the relevant automated checks from the repository and report their commands, results, and any checks that could not run.
+Review applicable ADRs and repository instructions for verification, infrastructure, and UI where relevant. Run checks agents can execute and evaluate, including end-to-end flows and browser-based visual inspection where appropriate. Human judgment alone is not a reason to delegate verification to a person. For an existing outline, replace human-assigned checks with agent-executable checks wherever possible.
 
-After implementing a phase:
-1. Run all automated verification commands listed in the Validation section
-2. Fix any issues before marking checkboxes complete
-3. Update checkboxes in the outline
-4. Update task-tracking progress when that capability is available
-5. **Pause for pending human verification**: After automated checks pass, if manual checks remain, inform the parent agent or human:
-   ```
-   Phase [N] Complete - Ready for Manual Verification
+If a needed capability is missing, arrange ADR-compatible tooling, environments, fixtures, instrumentation, access, or CI as a prerequisite before dependent work. Request permissions when possible and do not bypass security boundaries. Without an outline, run relevant checks and report their commands, results, evidence, and any blockers.
 
-   Automated verification passed:
-   - [List automated checks that passed]
+After implementing each phase, run its validation, fix failures, and record evidence before checking items. Update task-tracking progress when available. Mark the phase and overview item complete only after all validation passes. Continue within the assigned scope, verifying between phases; do not proceed past a failed or blocked prerequisite.
 
-   Please perform the manual verification steps listed in the outline:
-   - [List manual verification items]
-
-   Let me know when manual testing is complete so I can mark the phase complete.
-   ```
-
-If manual checks remain, do not mark phase title with ✅ until the human confirms manual verification passed. When no manual checks remain, mark the phase complete after automated verification passes and continue within the assigned scope.
-
-If instructed to execute multiple phases consecutively, skip the pause until the last phase. Verify between phases and leave unconfirmed manual checks pending. Return after the assigned scope so the parent can handle review and the next phase.
+Only request human action when verification requires physical action an agent cannot perform, or access or permission the agent cannot obtain or request. Explain the blocker, attempts to enable agent verification, and evidence needed. Leave the check and phase incomplete until evidence confirms it. Report other unavailable checks as blockers rather than claiming success or assigning them to a person.
 
 ## If You Get Stuck
 

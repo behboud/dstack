@@ -10,7 +10,9 @@ Read the completed research, design documents, original request, and named sourc
 
 ## 2. Read Relevant Code and Fill Gaps
 
-Read the source files cited by the documents and check the project's test and verification commands. Use the research agents for remaining questions and wait for their results before writing the outline.
+Read the source files cited by the documents, applicable repository instructions and ADRs, including testing, infrastructure, and UI decisions where relevant. Check the project's verification commands, tooling, environments, access, and CI against the behavior to verify. Use the research agents for remaining questions and wait for their results before writing the outline.
+
+Prefer checks agents can execute and evaluate, including end-to-end flows and visual inspection with browser tools where appropriate. Identify missing capabilities and ADR-compatible ways to enable them, such as a test environment, fixtures, instrumentation, browser access, or CI configuration. Obtain authorization when required; do not bypass permissions or security boundaries.
 
 ## 3. Read the Visual Guidance and Document Template
 
@@ -22,12 +24,14 @@ Read `references/slicing.md` and divide the work into slices that each make tang
 
 Adapt this approach to the actual work. Some changes are best as one phase; others need a safe preparatory step. Order phases so their checks can run with the work completed so far.
 
+When verification needs capabilities that are not yet available, include concrete setup work as a prerequisite or earlier phase, with its own validation, before the phases that depend on it. Specify how the capability will be made available, and distinguish existing commands from commands or infrastructure the plan will create. Follow applicable ADRs, including their constraints on local feedback and CI.
+
 For each phase, describe:
 
 - The result the phase delivers and why it comes next.
 - A compact change outline: relevant files, ownership, data structures, contracts, and behavior.
 - Tests following the project's existing patterns.
-- Runnable automated checks and any checks that need human judgment.
+- Agent-executable checks, their expected results, and how to obtain evidence.
 
 Choose and order the visual views for the phase. A contract or data shape may explain the work better than starting with a file tree. Put short explanations between views. Use focused diffs for existing shapes and full target shapes for new code. Use the tree format from `references/show-me.md` when file ownership matters.
 
@@ -35,7 +39,9 @@ Choose and order the visual views for the phase. A contract or data shape may ex
 
 Write `NN-structure-outline-<description>.md` in the selected task directory using the next available number. Include the relevant `repos` identifiers and SHAs, or `repos: []`.
 
-Add an **Implementation Overview** with an unchecked item for each phase title. Give every phase its result, **Change Outline**, and **Validation**. Separate **Automated Verification** from **Manual Verification**, including manual checks when they need human judgment. Use the repository's actual commands.
+Add an **Implementation Overview** with an unchecked item for each phase title. Give every phase its result, **Change Outline**, and **Validation**. Use actual commands where available and specify planned commands or tools and their setup otherwise. Human judgment or visual inspection alone is not a reason to assign a check to a person.
+
+Only include a human action when verification requires physical action an agent cannot perform, or access or permission the agent cannot obtain or request. State the precise blocker, what was attempted or must be attempted to enable agent verification, and the evidence needed to complete the check. Otherwise do not add a human verification section.
 
 Record unresolved scope or phase questions under **Open Questions**. Use clear phase titles and short explanations that let a person review the proposed changes.
 
